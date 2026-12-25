@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Heap Sort Visualization</title><link rel="stylesheet" href="style.css"></head>
+<body><main><h1>Heap Sort Visualization</h1>
+<div class="console">
+<div class="toolbar"><div class="controls"><label for="key">Key</label><input id="key" type="number" value="26" min="-999" max="999"><button id="insert">Insert Key</button><button id="del">Delete Key</button><button id="min">Min Heap</button><button id="max">Max Heap</button><button id="sort" class="sort">Sort</button><button id="reset">Reset</button><button id="clear">Clear</button><button id="trace">Trace</button></div>
+<div class="speed"><b>Visualization</b><div><label><input type="radio" name="speed" value="900"> Slow</label><label><input type="radio" name="speed" value="450" checked> Medium</label><label><input type="radio" name="speed" value="140" checked> Fast</label></div></div></div>
+<div class="extra"><button id="start">Start / Resume</button><button id="pause">Pause</button><button id="change">Change Selected</button><button id="view">Reset View</button><button id="left">Rotate Left</button><button id="right">Rotate Right</button><button id="flat">2D / 3D</button></div>
+<div id="status" role="status">READY: Choose Min Heap, Max Heap, or Sort.</div>
+<div class="info"><span id="counts"></span><span>Heap: <b id="type">Raw array</b></span><span>Time complexity: <b id="time">—</b></span><span>Aux. space: <b id="space">—</b></span><span>Comparisons: <b id="comp">0</b></span><span>Swaps: <b id="swaps">0</b></span></div>
+<div id="array" class="array"></div>
+<div class="treebox"><div class="treecaption" id="caption">Unsorted Subarray Heap Size</div><div id="stage"><svg id="tree" xmlns="http://www.w3.org/2000/svg" aria-label="Interactive heap tree"></svg></div></div>
+<div class="legend"><span><i class="red"></i> Keys being fixed</span><span><i class="pink"></i> Keys being swapped</span><span><i class="yellow"></i> Unsorted Keys</span><span><i class="green"></i> Detached sorted keys</span><span><i class="blue"></i> Selected key</span></div>
+<div id="logpanel" hidden><b>Operation trace</b><ol id="log"></ol></div>
+</div><p class="help">Click a key to select it; click another to swap. Enter a new value and press Change Selected to edit. Drag the tree to rotate in 3D. After editing, choose Min Heap or Max Heap to restore heap order.</p>
+</main><script src="app.js"></script></body></html>
