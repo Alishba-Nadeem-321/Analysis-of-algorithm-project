@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hoare Partitioning Visualization</title><link rel="stylesheet" href="style.css"></head>
+<body><h1>Visualization Example</h1><main>
+<h2>Visualization of Hoare Partitioning Algorithm</h2>
+<section class="controls">
+<fieldset><legend>Data Type</legend><label><input type="radio" name="type" value="string" checked> Strings</label><label><input type="radio" name="type" value="integer"> Integers</label><label><input type="radio" name="type" value="decimal"> Decimals</label></fieldset>
+<div class="actions"><label for="key">Input Key</label><input id="key" value="Saeed"><button id="insert">INSERT</button><button id="start" class="red">START</button><button id="reset">RESET</button><button id="clear">CLEAR</button></div>
+<fieldset><legend>Visualization Speed</legend><label><input type="radio" name="speed" value="1000"> Slow</label><label><input type="radio" name="speed" value="450" checked> Medium</label><label><input type="radio" name="speed" value="100"> Fast</label></fieldset>
+</section>
+<div id="status" role="status">STATUS: Ready</div>
+<div class="workspace"><section class="visual"><div id="array"></div><div class="pointers"><div>i</div><div>j</div><div id="ival">—</div><div id="jval">—</div></div></section>
+<aside><div class="code" id="code"></div><div class="inputlog"><strong>INPUT ARRAY</strong><pre id="log"></pre></div></aside></div>
+<section class="metrics"><strong>Time Complexity</strong><span>Best: O(n log n)</span><span>Average: O(n log n)</span><span>Worst: O(n²)</span><span>Auxiliary space: O(log n) average, O(n) worst</span><span id="counts">Comparisons: 0 | Swaps: 0</span></section>
+</main><footer>Quick Sort — Hoare Partitioning</footer><script src="app.js"></script></body></html>
